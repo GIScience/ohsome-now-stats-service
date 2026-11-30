@@ -89,7 +89,7 @@ class SystemTests {
                     .queryParamIfPresent("hashtag", Optional.ofNullable(hashtag))
                     .queryParam("startdate", startDate)
                     .queryParam("enddate", endDate)
-                    .queryParam("topics", listOf("changeset", "edit", "contributor", "building", "road"))
+                    .queryParam("topics", "changeset", "edit", "contributor", "building", "road")
                     .build()
             }
 
@@ -437,7 +437,7 @@ class SystemTests {
                     .path("/stats/user")
                     .queryParam("userId", "2186388")
                     .queryParam("hashtag", "hotosm-project-*")
-                    .queryParam("topics", listOf("edit", "road"))
+                    .queryParam("topics", "edit", "road")
                     .build()
             }
 
@@ -465,7 +465,7 @@ class SystemTests {
                 uriBuilder
                     .path("/stats/user")
                     .queryParam("userId", "2186388")
-                    .queryParam("topics", listOf("road", "building"))
+                    .queryParam("topics", "road", "building")
                     .build()
             }
 
@@ -493,7 +493,7 @@ class SystemTests {
                 uriBuilder
                     .path("/stats/user/interval")
                     .queryParam("userIds", "552187")
-                    .queryParam("topics", listOf("edit", "building"))
+                    .queryParam("topics", "edit", "building")
                     .queryParam("interval", "P1Y")
                     .build()
             }
@@ -520,7 +520,7 @@ class SystemTests {
                 uriBuilder
                     .path("/stats/user/country")
                     .queryParam("userIds", "552187")
-                    .queryParam("topics", listOf("edit", "building"))
+                    .queryParam("topics", "edit", "building")
                     .build()
             }
 
@@ -547,7 +547,7 @@ class SystemTests {
                 uriBuilder
                     .path("/stats/user/country")
                     .queryParam("userIds", "552187,11876234")
-                    .queryParam("topics", listOf("edit", "building"))
+                    .queryParam("topics", "edit", "building")
                     .build()
             }
 
